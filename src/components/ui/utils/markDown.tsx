@@ -1,6 +1,6 @@
 import type { Components } from "react-markdown";
 
-export const markdownComponents: Components = {
+export const markDown: Components = {
   h1: ({ node, ...props }) => (
     <h1
       className="text-2xl font-semibold border-b border-amber-300/40 pb-1 mb-3"

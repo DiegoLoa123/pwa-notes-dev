@@ -23,5 +23,8 @@
 - **React RemarkGfm:**  
   `npm install remark-gfm`
 
+- **React RemarkGfm:**  
+  `npm install vite-plugin-svgr`
+
 - **React Draggable:**  
   `npm install react-draggable`

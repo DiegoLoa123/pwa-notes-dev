@@ -1,0 +1,70 @@
+<svg width="210" height="210" viewBox="0 0 210 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_477_6)">
+<path d="M13.9453 126.82L114.402 101.719L177.188 139.371L76.7308 164.473L13.9453 126.82Z" fill="#FF5A5F"/>
+<path d="M13.9453 127.148L76.6992 164.63V208.359L13.9453 170.877V127.148Z" fill="#D93F44"/>
+<path d="M76.6992 164.51L177.188 139.453V183.303L76.6992 208.359V164.51Z" fill="#E84B50"/>
+<path d="M89.0039 170.738L169.395 149.297V178.305L89.0039 199.746V170.738Z" fill="#F6F1E7"/>
+<g opacity="0.9">
+<path d="M96.7969 177.188L164.473 157.91Z" fill="black"/>
+<path d="M96.7969 177.188L164.473 157.91" stroke="#D8D1C4" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.9">
+<path d="M96.7969 187.031L164.473 168.164Z" fill="black"/>
+<path d="M96.7969 187.031L164.473 168.164" stroke="#D8D1C4" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.9">
+<path d="M96.7969 197.285L164.473 178.418Z" fill="black"/>
+<path d="M96.7969 197.285L164.473 178.418" stroke="#D8D1C4" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.12">
+<path d="M13.9453 127.148L114.023 101.719Z" fill="black"/>
+<path d="M13.9453 127.148L114.023 101.719" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M23.3789 76.8633L123.583 52.0898L186.211 89.25L86.0066 114.023L23.3789 76.8633Z" fill="#2ECC71"/>
+<path d="M23.3789 77.1094L86.1328 114.402V157.91L23.3789 120.617V77.1094Z" fill="#1F8F4F"/>
+<path d="M86.1328 114.061L186.211 89.0039V132.853L86.1328 157.91V114.061Z" fill="#27AE60"/>
+<path d="M98.8477 120.76L179.238 99.668V128.205L98.8477 149.297V120.76Z" fill="#FBF7EE"/>
+<g opacity="0.9">
+<path d="M106.23 127.148L174.727 108.281Z" fill="black"/>
+<path d="M106.23 127.148L174.727 108.281" stroke="#DDD5C8" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.9">
+<path d="M106.23 136.582L174.727 118.535Z" fill="black"/>
+<path d="M106.23 136.582L174.727 118.535" stroke="#DDD5C8" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.9">
+<path d="M106.23 147.246L174.727 127.969Z" fill="black"/>
+<path d="M106.23 147.246L174.727 127.969" stroke="#DDD5C8" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.13">
+<path d="M23.3789 77.1094L123.867 52.0898Z" fill="black"/>
+<path d="M23.3789 77.1094L123.867 52.0898" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M32.8125 26.7422L133.269 1.64062L196.055 39.293L95.598 64.3945L32.8125 26.7422Z" fill="#2D7FF9"/>
+<path d="M32.8125 26.6602L95.5664 64.3314V108.281L32.8125 70.61V26.6602Z" fill="#174FB0"/>
+<path d="M95.5664 64.1708L196.055 38.9648V83.0753L95.5664 108.281V64.1708Z" fill="#1F66D6"/>
+<path d="M108.281 70.6597L187.852 49.2188V78.2271L108.281 99.668V70.6597Z" fill="#FBF8EF"/>
+<g opacity="0.9">
+<path d="M115.254 77.1094L183.34 57.832Z" fill="black"/>
+<path d="M115.254 77.1094L183.34 57.832" stroke="#DDD6C9" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.9">
+<path d="M115.254 86.9531L183.34 68.4961Z" fill="black"/>
+<path d="M115.254 86.9531L183.34 68.4961" stroke="#DDD6C9" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g opacity="0.9">
+<path d="M115.254 96.7969L183.34 78.3398Z" fill="black"/>
+<path d="M115.254 96.7969L183.34 78.3398" stroke="#DDD6C9" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path opacity="0.95" d="M90.5924 10.895L108.981 6.80467L104.961 56.6428L96.5481 48.9972L87.0189 55.1955L90.5924 10.895Z" fill="#FF4D4D"/>
+<g opacity="0.14">
+<path d="M32.8125 26.6602L133.301 1.64062Z" fill="black"/>
+<path d="M32.8125 26.6602L133.301 1.64062" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_477_6">
+<rect width="210" height="210" fill="white"/>
+</clipPath>
+</defs>
+</svg>

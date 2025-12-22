@@ -22,9 +22,7 @@ export default function AppRoutes() {
 
             <Route path="notes" element={<MainLayout />}>
               <Route index element={<NotesList />} />
-            </Route>
-            
-            <Route path="notes">
+              
               <Route path="new" element={<NoteEditor mode="create"/>} />
               <Route path=":id" element={<NoteEditor mode="edit"/>} />
             </Route>
