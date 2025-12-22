@@ -14,7 +14,8 @@ export const markDown: Components = {
     />
   ),
   p: ({ node, ...props }) => (
-    <p className="mb-2 leading-relaxed" {...props} />
+    <p className="mb-2 leading-relaxed" {...props} 
+      style={{ overflowWrap: "anywhere", wordBreak: "break-word" }}/>
   ),
   li: ({ node, ...props }) => (
     <li className="ml-4 list-disc mb-1" {...props} />
