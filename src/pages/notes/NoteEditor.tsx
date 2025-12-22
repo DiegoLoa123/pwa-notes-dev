@@ -304,7 +304,7 @@ const NoteEditor = ({ mode }: NoteEditorProps) => {
         </div>
       </header>
 
-      <main className="max-w-5xl mx-1 lg:mx-2 xl:mx-auto my-1 sm:my-4 flex flex-col gap-4">
+      <main className="max-w-screen md:max-w-5xl mx-1 lg:mx-2 xl:mx-auto my-1 sm:my-4 flex flex-col gap-4">
         {/* Zona principal del editor */}
         <div className={`grid gap-2 md:gap-4 ${isPreviewMode && 'md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]'}`}>
           {/* Columna izquierda: título + contenido */}
